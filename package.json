@@ -1,0 +1,14 @@
+{
+  "name": "luau-leakcheck",
+  "version": "1.0.0",
+  "description": "Finds webhooks, tokens and keys in Lua and Luau scripts before you release them",
+  "type": "module",
+  "bin": { "luau-leakcheck": "cli.mjs" },
+  "files": ["cli.mjs", "lib"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "repository": "github:pufussec/luau-leakcheck",
+  "homepage": "https://pufus.win",
+  "keywords": ["luau", "lua", "roblox", "fivem", "security", "secrets", "webhook"],
+  "license": "MIT"
+}

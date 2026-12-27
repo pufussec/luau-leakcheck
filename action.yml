@@ -1,0 +1,16 @@
+name: Luau leakcheck
+description: Finds webhooks, tokens and keys in Lua and Luau scripts
+author: Pufus
+branding:
+  icon: search
+  color: red
+inputs:
+  paths:
+    description: Files or folders to check, one per line
+    default: .
+  strict:
+    description: Fail on warnings too
+    default: "false"
+runs:
+  using: node24
+  main: action.mjs
