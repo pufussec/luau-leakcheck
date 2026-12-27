@@ -14,7 +14,7 @@ src/main.luau
 2 problems in 1 of 8 files
 ```
 
-It has no dependencies, makes no network requests and never prints a whole secret. It needs Node 20 or newer.
+It has no dependencies, makes no network requests and never prints a whole secret. It needs Node 20 or newer, and Git for the command above.
 
 ## Why not a normal secret scanner
 
